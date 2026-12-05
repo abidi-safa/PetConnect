@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Demande d'adoption – PetConnect</title>
+
+    <!-- Polices -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Icône -->
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/commun.css">
+    <link rel="stylesheet" href="css/adoption.css">
+
+</head>
+
+<body data-page="adoption">
+    <header class="site-header">
+        <a class="logo" href="index.html">
+
+            <img src="img/logo.svg" alt="" width="44" height="44">
+
+            <span>PetConnect</span>
+
+        </a>
+        <button class="burger" aria-expanded="false" aria-controls="menu">
+
+            Menu
+
+        </button>
+        <nav id="menu" aria-label="Navigation principale">
+
+            <a data-p="accueil" href="index.html">Accueil</a>
+
+            <a data-p="animaux" href="animaux.html">Animaux</a>
+
+            <a data-p="adoption" href="adoption.html">Adoption</a>
+
+            <a data-p="favoris" href="favoris.html">Favoris</a>
+
+            <a data-p="contact" href="favoris.html#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <main class="contenu" style="max-width:760px">
+
+        <h1>Demande d'adoption</h1>
+
+        <p>
+            Formulaire fictif : votre demande est enregistrée
+            uniquement dans votre navigateur.
+        </p>
+
+        <form id="form-adoption" novalidate>
+
+            <fieldset>
+
+                <legend>Animal</legend>
+
+                <div>
+
+                    <label for="animal">Animal à adopter</label>
+
+                    <select id="animal" name="animal">
+
+                        <option value="">Choisir</option>
+
+                    </select>
+
+                    <span class="erreur" id="err-animal" role="alert"></span>
+
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+
+                <legend>Vos coordonnées</legend>
+                <div>
+
+                    <label for="nom">Nom complet</label>
+
+                    <input id="nom" name="nom" type="text">
+
+                    <span class="erreur" id="err-nom" role="alert"></span>
+
+                </div>
+                <div>
+
+                    <label for="email">Email</label>
+
+                    <input id="email" name="email" type="email">
+
+                    <small class="aide">Exemple : nom@mail.com</small>
+
+                    <span class="erreur" id="err-email" role="alert"></span>
+
+                </div>
+
+                <div>
+
+                    <label for="tel">Téléphone</label>
+
+                    <input id="tel" name="tel" type="tel">
+
+                    <small class="aide">8 chiffres, ex. 20 123 456</small>
+
+                    <span class="erreur" id="err-tel" role="alert"></span>
+
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+
+                <legend>Logement et expérience</legend>
+                <div>
+
+                    <label for="logement">Type de logement</label>
+
+                    <select id="logement" name="logement">
+
+                        <option value="">Choisir</option>
+
+                        <option value="Appartement">Appartement</option>
+
+                        <option value="Maison avec jardin">Maison avec jardin</option>
+
+                        <option value="Maison sans jardin">Maison sans jardin</option>
+
+                    </select>
+
+                    <span class="erreur" id="err-logement" role="alert"></span>
+
+                </div>
+                <div>
+
+                    <label for="exp">Expérience avec les animaux</label>
+                    <select id="exp" name="exp">
+                        <option value="">Choisir</option>
+                        <option value="Aucune">Aucune</option>
+                        <option value="Un peu">Un peu</option>
+                        <option value="Confirmée">Confirmée</option>
+                    </select>
+                    <span class="erreur" id="err-exp" role="alert"></span>
+
+                </div>
+                <div>
+                    <label for="motivation">Votre motivation</label>
+                    <textarea id="motivation" name="motivation" rows="4"></textarea>
+                    <small class="aide">30 caractères minimum.</small>
+                    <span class="erreur" id="err-motivation" role="alert"></span>
+                </div>
+            </fieldset>
+            <div class="check">
+                <input type="checkbox" id="engage" name="engage">
+                <label for="engage">
+                    Je m'engage à offrir des soins, une alimentation adaptée
+                    et un suivi vétérinaire à l'animal, pour toute sa vie.
+                </label>
+            </div>
+            <span class="erreur" id="err-engage" role="alert"></span>
+            <br>
+            <button class="btn" type="submit">
+                Voir le récapitulatif
+            </button>
+        </form>
+        <section id="recap" hidden>
+            <h2>Récapitulatif</h2>
+            <dl id="recap-liste"></dl>
+            <div class="actions">
+                <button class="btn sec" id="modifier">
+                    Modifier
+                </button>
+                <button class="btn" id="enregistrer">
+                    Enregistrer la demande
+                </button>
+            </div>
+        </section>
+        <section id="confirmation" class="message-ok" hidden>
+            <h2>Demande enregistrée</h2>
+            <p>
+                Référence :
+                <strong id="reference"></strong>
+            </p>
+            <p>
+                Simulation : aucun email n'a été envoyé.
+                <a href="animaux.html">Retour au catalogue</a>
+            </p>
+        </section>
+    </main>
+    <footer>
+    <p>
+        © 2026 PetConnect – Tous droits réservés.
+        Un animal heureux, une famille comblée.
+    </p>
+</footer>
+    <script src="js/data.js"></script>
+    <script src="js/commun.js"></script>
+    <script src="js/adoption.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Accueil – PetConnect</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="css/commun.css">
+    <link rel="stylesheet" href="css/accueil.css">
+</head>
+
+<body data-page="accueil">
+
+    <header class="site-header">
+
+        <!-- Logo -->
+        <a class="logo" href="index.html">
+            <img src="img/logo.svg" alt="Logo PetConnect" width="44" height="44">
+            PetConnect
+        </a>
+        <button class="burger" aria-expanded="false" aria-controls="menu">
+
+            Menu
+
+        </button>
+        <nav id="menu" aria-label="Navigation principale">
+            <a data-p="accueil" href="index.html">Accueil</a>
+            <a data-p="animaux" href="animaux.html">Animaux</a>
+            <a data-p="adoption" href="adoption.html">Adoption</a>
+            <a data-p="favoris" href="favoris.html">Favoris</a>
+            <a data-p="contact" href="favoris.html#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-texte">
+
+                <h1>Un foyer pour chaque patte.</h1>
+
+                <p>
+                    PetConnect est une association qui met en relation
+                    des animaux sans famille et des adoptants prêts à
+                    s'engager pour de bon. Adopter, c'est un engagement
+                    de plusieurs années.
+                </p>
+
+                <a class="btn" href="animaux.html">
+                    Rencontrer les animaux
+                </a>
+
+            </div>
+
+            <!-- Diaporama de photos -->
+            <figure class="slider" aria-label="Diaporama de pensionnaires"
+                    style="margin: 0;">
+
+                <img id="slide-img" src="" alt="">
+
+                <figcaption id="slide-leg"></figcaption>
+
+                <!-- Bouton précédent -->
+                <button id="prev" aria-label="Photo précédente">
+                    ‹
+                </button>
+
+        
+                <button id="next" aria-label="Photo suivante">
+                    ›
+                </button>
+
+            </figure>
+
+        </section>
+
+
+        <!-- ====== AUTRES SECTIONS ====== -->
+        <div class="contenu">
+
+
+            <section>
+
+                <h2>Nos pensionnaires à la une</h2>
+
+                <div class="grille" id="vedettes"></div>
+
+            </section>
+
+
+            <section style="margin-top: 2.5rem;">
+
+                <h2>Adopter en 4 étapes</h2>
+
+                <ol class="etapes">
+
+                    <li>
+                        <h3>Choisir</h3>
+                        Parcourez le catalogue et ajoutez vos coups
+                        de cœur aux favoris.
+                    </li>
+
+                    <li>
+                        <h3>Demander</h3>
+                        Remplissez la demande d'adoption.
+                    </li>
+
+                    <li>
+                        <h3>Rencontrer</h3>
+                        Venez faire connaissance avec l'animal.
+                    </li>
+
+                    <li>
+                        <h3>Accueillir</h3>
+                        Signez l'engagement et ramenez-le à la maison.
+                    </li>
+
+                </ol>
+
+            </section>
+            <section style="margin-top: 2.5rem;">
+
+                <h2>
+                    L'association en chiffres
+                    <small>(données fictives)</small>
+                </h2>
+
+                <div class="chiffres">
+
+                    <div>
+                        <strong id="n-dispo"></strong>
+                        animaux à adopter
+                    </div>
+
+                    <div>
+                        <strong id="n-adop"></strong>
+                        animaux adoptés
+                    </div>
+
+                    <div>
+                        <strong>120</strong>
+                        bénévoles (fictif)
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <section style="margin-top: 2.5rem;">
+
+                <h2>
+                    Témoignages
+                    <small>(fictifs)</small>
+                </h2>
+
+                <div class="temoignages">
+
+                    <blockquote>
+                        « Rex a changé notre quotidien,
+                        merci à toute l'équipe ! »
+
+                        <small>
+                            Témoignage fictif – Amira, Sousse
+                        </small>
+                    </blockquote>
+
+                    <blockquote>
+                        « Un accompagnement sérieux avant
+                        et après l'adoption. »
+
+                        <small>
+                            Témoignage fictif – Karim, Monastir
+                        </small>
+                    </blockquote>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+    <p>
+        © 2026 PetConnect – Tous droits réservés.
+        Un animal heureux, une famille comblée.
+    </p>
+</footer>
+
+
+    <script src="js/data.js"></script>
+    <script src="js/commun.js"></script>
+    <script src="js/accueil.js"></script>
+
+</body>
+</html>

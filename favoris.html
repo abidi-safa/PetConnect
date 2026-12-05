@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Favoris et contact – PetConnect</title>
+
+    <!-- Polices Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Icône du site -->
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <!-- Fichiers CSS -->
+    <link rel="stylesheet" href="css/commun.css">
+    <link rel="stylesheet" href="css/favoris.css">
+</head>
+
+<body data-page="favoris">
+    <header class="site-header">
+
+        <!-- Logo -->
+        <a class="logo" href="index.html">
+            <img src="img/logo.svg" alt="Logo PetConnect" width="44" height="44">
+            <span>PetConnect</span>
+        </a>
+
+        <!-- Bouton du menu mobile -->
+        <button class="burger" aria-expanded="false" aria-controls="menu">
+            Menu
+        </button>
+
+        <!-- Navigation principale -->
+        <nav id="menu" aria-label="Navigation principale">
+
+            <a data-p="accueil" href="index.html">Accueil</a>
+
+            <a data-p="animaux" href="animaux.html">Animaux</a>
+
+            <a data-p="adoption" href="adoption.html">Adoption</a>
+
+            <a data-p="favoris" href="favoris.html">Favoris</a>
+
+            <a data-p="contact" href="favoris.html#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==================== CONTENU PRINCIPAL ==================== -->
+    <main class="contenu">
+
+
+        <!-- ==========================================
+             1. SECTION DES ANIMAUX FAVORIS
+        =========================================== -->
+
+        <section>
+
+            <h1>Mes favoris</h1>
+
+            <!-- Les cartes des animaux favoris seront ajoutées par JavaScript -->
+            <div class="grille" id="liste"></div>
+
+            <!-- Message affiché si aucun favori -->
+            <p class="vide" id="vide" hidden>
+
+                Aucun favori pour l'instant.
+
+                <a href="animaux.html">Parcourir les animaux</a>
+
+            </p>
+
+        </section>
+
+
+        <!-- ==========================================
+             2. SECTION QUESTIONS FRÉQUENTES (FAQ)
+        =========================================== -->
+
+        <section style="margin-top: 3rem;">
+
+            <h2>Questions fréquentes</h2>
+
+
+            <!-- Question 1 -->
+            <button class="faq-q"
+                    aria-expanded="false"
+                    aria-controls="r1"
+                    id="q1">
+
+                Qui peut adopter ?
+
+            </button>
+
+            <div class="faq-r"
+                 id="r1"
+                 role="region"
+                 aria-labelledby="q1"
+                 hidden>
+
+                Toute personne majeure, prête à s'engager
+                sur la durée de vie de l'animal.
+
+            </div>
+
+
+            <!-- Question 2 -->
+            <button class="faq-q"
+                    aria-expanded="false"
+                    aria-controls="r2"
+                    id="q2">
+
+                Combien coûte une adoption ?
+
+            </button>
+
+            <div class="faq-r"
+                 id="r2"
+                 role="region"
+                 aria-labelledby="q2"
+                 hidden>
+
+                Des frais symboliques couvrent vaccins
+                et identification (information fictive).
+
+            </div>
+
+
+            <!-- Question 3 -->
+            <button class="faq-q"
+                    aria-expanded="false"
+                    aria-controls="r3"
+                    id="q3">
+
+                Puis-je rendre l'animal ?
+
+            </button>
+
+            <div class="faq-r"
+                 id="r3"
+                 role="region"
+                 aria-labelledby="q3"
+                 hidden>
+
+                L'association le reprend toujours plutôt
+                que de le voir abandonné.
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             3. SECTION CONTACT
+        =========================================== -->
+
+        <section id="contact" class="deux"
+                 style="margin-top: 3rem;">
+
+
+            <!-- Colonne 1 : Formulaire de contact -->
+            <div>
+
+                <h2>Contact</h2>
+
+                <form id="form-contact" novalidate>
+
+
+                    <!-- Champ : Nom -->
+                    <div>
+
+                        <label for="nom">Nom</label>
+
+                        <input id="nom"
+                               name="nom"
+                               type="text">
+
+                        <span class="erreur"
+                              id="err-nom"
+                              role="alert"></span>
+
+                    </div>
+
+
+                    <!-- Champ : Email -->
+                    <div>
+
+                        <label for="email">Email</label>
+
+                        <input id="email"
+                               name="email"
+                               type="email">
+
+                        <span class="erreur"
+                              id="err-email"
+                              role="alert"></span>
+
+                    </div>
+
+
+                    <!-- Champ : Sujet -->
+                    <div>
+
+                        <label for="sujet">Sujet</label>
+
+                        <input id="sujet"
+                               name="sujet"
+                               type="text">
+
+                        <span class="erreur"
+                              id="err-sujet"
+                              role="alert"></span>
+
+                    </div>
+
+
+                    <!-- Champ : Message -->
+                    <div>
+
+                        <label for="message">Message</label>
+
+                        <textarea id="message"
+                                  name="message"
+                                  rows="4"></textarea>
+
+                        <span class="erreur"
+                              id="err-message"
+                              role="alert"></span>
+
+                    </div>
+
+
+                    <br>
+
+                    <!-- Bouton d'envoi -->
+                    <button class="btn" type="submit">
+
+                        Envoyer le message
+
+                    </button>
+
+                </form>
+
+
+                <!-- Message de confirmation -->
+                <p class="message-ok" id="contact-ok" hidden>
+
+                    Message reçu (simulation : rien n'a été envoyé).
+
+                </p>
+
+            </div>
+
+
+            <!-- Colonne 2 : Coordonnées -->
+            <div>
+
+                <h2>Coordonnées fictives</h2>
+
+                <p>
+
+                    PetConnect, 12 rue des Pattes, Sousse
+                    <br>
+
+                    Tél. : 73 000 000
+                    <br>
+
+                    contact@petconnect.example
+                    <br>
+
+                    Ouvert du lundi au samedi, 9h–17h.
+
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================== PIED DE PAGE ==================== -->
+    <footer>
+
+        <p>
+            PetConnect est un site fictif réalisé dans un cadre
+            pédagogique. Aucune donnée n'est transmise :
+            tout reste dans votre navigateur.
+        </p>
+
+    </footer>
+
+
+    <!-- ==================== FICHIERS JAVASCRIPT ==================== -->
+    <script src="js/data.js"></script>
+    <script src="js/commun.js"></script>
+    <script src="js/favoris.js"></script>
+
+</body>
+</html>

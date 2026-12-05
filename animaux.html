@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Animaux – PetConnect</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Icône -->
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/commun.css">
+    <link rel="stylesheet" href="css/animaux.css">
+</head>
+
+<body data-page="animaux">
+
+    <!-- ==================== EN-TÊTE ==================== -->
+
+    <header class="site-header">
+
+        <!-- Logo -->
+        <a class="logo" href="index.html">
+            <img src="img/logo.svg" alt="" width="44" height="44">
+            <span>PetConnect</span>
+        </a>
+
+        <!-- Menu mobile -->
+        <button class="burger" aria-expanded="false" aria-controls="menu">
+            Menu
+        </button>
+
+        <!-- Navigation -->
+        <nav id="menu" aria-label="Navigation principale">
+
+            <a data-p="accueil" href="index.html">Accueil</a>
+            <a data-p="animaux" href="animaux.html">Animaux</a>
+            <a data-p="adoption" href="adoption.html">Adoption</a>
+            <a data-p="favoris" href="favoris.html">Favoris</a>
+            <a data-p="contact" href="favoris.html#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==================== CONTENU PRINCIPAL ==================== -->
+
+    <main class="contenu">
+
+        <h1>Les animaux à adopter</h1>
+
+
+        <!-- ==================== FILTRES ==================== -->
+
+        <form class="filtres" aria-label="Filtres" onsubmit="return false">
+
+
+            <!-- Recherche par nom -->
+            <div>
+
+                <label for="q">Rechercher par nom</label>
+
+                <input id="q"
+                       type="search"
+                       placeholder="Ex : Luna">
+
+            </div>
+
+
+            <!-- Filtre par espèce -->
+            <div>
+
+                <label for="espece">Espèce</label>
+
+                <select id="espece">
+
+                    <option value="">Toutes</option>
+                    <option>Chien</option>
+                    <option>Chat</option>
+                    <option>Lapin</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Filtre par âge -->
+            <div>
+
+                <label for="age">Âge</label>
+
+                <select id="age">
+
+                    <option value="">Tous</option>
+                    <option value="bebe">Moins d'un an</option>
+                    <option value="jeune">1 à 3 ans</option>
+                    <option value="adulte">4 à 7 ans</option>
+                    <option value="senior">8 ans et +</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Filtre par taille -->
+            <div>
+
+                <label for="taille">Taille</label>
+
+                <select id="taille">
+
+                    <option value="">Toutes</option>
+                    <option>Petit</option>
+                    <option>Moyen</option>
+                    <option>Grand</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Filtre par disponibilité -->
+            <div>
+
+                <label for="dispo">Disponibilité</label>
+
+                <select id="dispo">
+
+                    <option value="">Tous</option>
+                    <option value="disponible">Disponible</option>
+                    <option value="adopté">Adopté</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Tri par âge -->
+            <div>
+
+                <label for="tri">Trier par âge</label>
+
+                <select id="tri">
+
+                    <option value="">Sans tri</option>
+                    <option value="asc">Du plus jeune</option>
+                    <option value="desc">Du plus âgé</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Réinitialisation des filtres -->
+            <button type="reset" class="btn sec petit" id="reset">
+
+                Réinitialiser
+
+            </button>
+
+        </form>
+
+
+        <!-- ==================== RÉSULTATS ==================== -->
+
+        <!-- Nombre d'animaux trouvés -->
+        <p id="compteur" aria-live="polite"></p>
+
+        <!-- Liste des animaux -->
+        <div class="grille" id="liste"></div>
+
+        <!-- Message si aucun résultat -->
+        <p class="vide" id="vide" hidden>
+
+            Aucun animal ne correspond. Modifiez vos filtres.
+
+        </p>
+
+    </main>
+
+
+    <!-- ==================== PIED DE PAGE ==================== -->
+
+    <footer>
+
+        <p>
+            PetConnect est un site fictif réalisé dans un cadre
+            pédagogique. Aucune donnée n'est transmise :
+            tout reste dans votre navigateur.
+        </p>
+
+    </footer>
+
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+
+    <script src="js/data.js"></script>
+    <script src="js/commun.js"></script>
+    <script src="js/animaux.js"></script>
+
+</body>
+</html>

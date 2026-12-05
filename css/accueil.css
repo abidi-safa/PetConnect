@@ -1,0 +1,155 @@
+
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+
+    background: linear-gradient(120deg, #FFE9C7, #FFD6D0);
+
+    border-radius: 0 0 40px 40px;
+    padding: 3rem 1.2rem;
+}
+
+
+.hero > * {
+    max-width: 520px;
+}
+
+/* Positionnement du texte */
+.hero-texte {
+    justify-self: end;
+}
+
+/* Paragraphe de présentation */
+.hero p {
+    font-size: 1.1rem;
+}
+/* Conteneur du diaporama */
+.slider {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(74, 44, 90, .25);
+}
+
+/* Image  */
+.slider img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+/*Définit le rapport entre la largeur et la hauteur de l'image. */
+    object-fit: cover;
+}
+
+/* Légende  */
+.slider figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(46, 34, 51, .75);
+    color: #fff;
+    padding: .5rem 1rem;
+}
+
+/* Boutons précédent et suivant */
+.slider button {
+    position: absolute;
+    top: 45%;
+    background: #fff;
+    border: 0;
+    border-radius: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+/* Bouton précédent */
+#prev {
+    left: .5rem;
+}
+
+/* Bouton suivant */
+#next {
+    right: .5rem;
+}
+.etapes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+
+    padding: 0;
+    list-style: none;
+
+    counter-reset: e;
+}
+
+.etapes li {
+    counter-increment: e;
+
+    background: #fff;
+    border: 2px solid var(--bord);
+    border-radius: var(--r);
+    padding: 1rem;
+}
+.etapes li::before {
+    content: counter(e);
+
+    display: inline-grid;
+    place-items: center;
+
+    width: 2rem;
+    height: 2rem;
+
+    border-radius: 50%;
+    background: var(--miel);
+
+    font-weight: 800;
+    margin-bottom: .4rem;
+}
+
+
+/* Conteneur des chiffres */
+.chiffres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.chiffres div {
+    flex: 1;
+    min-width: 140px;
+
+    background: var(--prune);
+    color: #fff;
+
+    border-radius: var(--r);
+    padding: 1rem;
+
+    text-align: center;
+}
+.chiffres strong {
+    display: block;
+
+    font: 600 2rem 'Fredoka', sans-serif;
+    color: var(--miel);
+}
+.temoignages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+}
+blockquote {
+    margin: 0;
+    background: #fff;
+    border-left: 5px solid var(--miel);
+    padding: 1rem;
+    border-radius: var(--r);
+}
+blockquote small {
+    display: block;
+    color: var(--gris);
+}
+

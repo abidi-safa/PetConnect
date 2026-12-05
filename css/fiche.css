@@ -1,0 +1,36 @@
+
+.fiche-grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+.galerie > img {
+    width: 100%;
+    border-radius: var(--r);
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+.miniatures {
+    display: flex;
+    gap: .5rem;
+    margin-top: .5rem;
+}
+.miniatures button {
+    padding: 0;
+    border: 2px solid var(--bord);
+    border-radius: 10px;
+    overflow: hidden;
+
+    cursor: pointer;
+    width: 80px;
+    background: none;
+}
+.miniatures button:hover {
+    border-color: var(--miel);
+}
+.procedure {
+    margin-top: 2rem;
+    background: #FFE9C7;
+    padding: 1rem 1.4rem;
+    border-radius: var(--r);
+}

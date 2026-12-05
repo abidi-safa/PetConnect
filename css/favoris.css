@@ -1,0 +1,29 @@
+.faq-q {
+    width: 100%;
+    text-align: left;
+    background: #fff;
+    border: 2px solid var(--bord);
+    border-radius: 10px;
+    padding: .8rem 1rem;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    margin-top: .5rem;
+}
+.faq-q::after {
+    content: "+";
+    font-size: 1.3rem;
+}
+.faq-q[aria-expanded=true]::after {
+    content: "−";
+}
+.faq-r {
+    padding: .5rem 1rem;
+}
+.deux {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
